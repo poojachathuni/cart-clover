@@ -1,0 +1,3 @@
+- [x] Build the responsive Goodform Market storefront and product search/filter/sort.
+- [x] Add a localStorage-backed cart, stock-safe simulated checkout, and order confirmation/history.
+- [ ] Run reducer and routing tests, then verify the shopper flow in the live preview.

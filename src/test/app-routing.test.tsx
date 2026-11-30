@@ -14,4 +14,11 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("matches the order history and confirmation pages", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    expect(router.matchRoutes("/orders").at(-1)?.routeId).not.toBe(rootRouteId);
+    expect(router.matchRoutes("/orders/ORD-ABCD1234").at(-1)?.routeId).not.toBe(rootRouteId);
+  });
 });

@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep commerce state in the browser-side reducer and localStorage store; retain order snapshots and rebuild ID/email indexes from the order array so this demo needs no server dependency.
